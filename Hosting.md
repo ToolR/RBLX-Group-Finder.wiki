@@ -1,5 +1,6 @@
 # How to host
 
+# Replit, etc. 
 You may host this on free hosting services like glitch, repl.it, etc. 
 I personally used repl.it since it's easier to use.
 
