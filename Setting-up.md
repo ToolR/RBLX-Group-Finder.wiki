@@ -16,5 +16,3 @@ You also need to run
 
 `pip install discord_webhook`
 In your command promt / terminal. 
-
-## Next page explains how to host it
